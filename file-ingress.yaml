@@ -4,7 +4,7 @@ metadata:
   name: file-ingress
   namespace: default
 spec:
-  ingressClassName: nginx
+  ingressClassName: nginx-f5
   rules:
   - host: file.parumenn.com
     http:
