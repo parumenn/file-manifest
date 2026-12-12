@@ -4,7 +4,7 @@ metadata:
   name: file-app
   namespace: default
 spec:
-  replicas: 2 # ローリングアップデート時に無停止にするため2台にします
+  replicas: 0 # ローリングアップデート時に無停止にするため2台にします
   selector:
     matchLabels:
       app: file-app
